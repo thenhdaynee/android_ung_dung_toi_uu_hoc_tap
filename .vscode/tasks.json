@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Android: Build Debug APK",
+      "type": "shell",
+      "command": "C:\\StudyPlannerBuild\\gradlew.bat",
+      "args": ["assembleDebug"],
+      "options": {
+        "env": {
+          "JAVA_HOME": "C:\\Program Files\\Microsoft\\jdk-17.0.21.103-hotspot",
+          "ANDROID_HOME": "${env:LOCALAPPDATA}\\Android\\Sdk"
+        }
+      },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Install & Run",
+      "type": "shell",
+      "command": "C:\\StudyPlannerBuild\\gradlew.bat",
+      "args": ["installDebug"],
+      "dependsOn": ["Android: Build Debug APK"],
+      "options": {
+        "env": {
+          "JAVA_HOME": "C:\\Program Files\\Microsoft\\jdk-17.0.21.103-hotspot",
+          "ANDROID_HOME": "${env:LOCALAPPDATA}\\Android\\Sdk"
+        }
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Launch MainActivity",
+      "type": "shell",
+      "command": "${env:LOCALAPPDATA}\\Android\\Sdk\\platform-tools\\adb.exe shell am start -n com.thanhnguyen.studyplanner/.MainActivity",
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Clean Build",
+      "type": "shell",
+      "command": "C:\\StudyPlannerBuild\\gradlew.bat",
+      "args": ["clean", "assembleDebug"],
+      "options": {
+        "env": {
+          "JAVA_HOME": "C:\\Program Files\\Microsoft\\jdk-17.0.21.103-hotspot",
+          "ANDROID_HOME": "${env:LOCALAPPDATA}\\Android\\Sdk"
+        }
+      },
+      "problemMatcher": []
+    }
+  ]
+}

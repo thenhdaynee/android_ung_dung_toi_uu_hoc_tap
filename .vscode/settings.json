@@ -1,0 +1,18 @@
+{
+  "java.home": "C:\\Program Files\\Microsoft\\jdk-17.0.21.103-hotspot",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-17",
+      "path": "C:\\Program Files\\Microsoft\\jdk-17.0.21.103-hotspot",
+      "default": true
+    }
+  ],
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.gradle.buildDelegate": "gradle",
+  "gradle.nestedProjects": false,
+  "kotlin.languageServer.enabled": true,
+  "files.exclude": {
+    "**/.gradle": true,
+    "**/build": true
+  }
+}

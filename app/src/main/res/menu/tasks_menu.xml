@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_sample_5"
+        android:title="Tạo 5 môn mẫu"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_sample_10"
+        android:title="Tạo 10 môn mẫu"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_sample_15"
+        android:title="Tạo 15 môn mẫu"
+        app:showAsAction="never" />
+</menu>

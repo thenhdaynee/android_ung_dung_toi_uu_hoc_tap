@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1E3A8A</color>
+    <color name="primary_light">#DBEAFE</color>
+    <color name="background">#F8FAFC</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+
+    <color name="success">#16A34A</color>
+    <color name="warning">#EA580C</color>
+    <color name="danger">#DC2626</color>
+
+    <color name="priority_high">#DC2626</color>
+    <color name="priority_medium">#EA580C</color>
+    <color name="priority_low">#16A34A</color>
+
+    <color name="slot_free_bg">#DCFCE7</color>
+    <color name="slot_busy_bg">#E2E8F0</color>
+</resources>
